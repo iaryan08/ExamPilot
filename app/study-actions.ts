@@ -3,7 +3,7 @@
 import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
 import { extractText, getDocumentProxy } from 'unpdf';
-import { coachPrompt } from '@/lib/ai';
+import { coachPrompt, NOT_COVERED } from '@/lib/ai';
 import { isContents, isOverview } from '@/lib/citations';
 import { toPassages } from '@/lib/passages';
 import { requireUser } from '@/lib/supabase-server';
@@ -140,7 +140,7 @@ export async function askQuestion(form: FormData) {
     }
   }
 
-  await supabase.from('messages').insert({ chat_id: chatId, role: 'assistant', content: reply.slice(0, 20000), sources });
+  await supabase.from('messages').insert({ chat_id: chatId, role: 'assistant', content: reply.slice(0, 20000), sources: reply === NOT_COVERED ? [] : sources });
   revalidatePath(home, 'layout');
   redirect(chatPath);
 }

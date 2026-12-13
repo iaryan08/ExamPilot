@@ -12,6 +12,9 @@ const failure = (status: number, detail: string) => {
   return `the AI returned error ${status}`;
 };
 
+/** The reply when the group's files do not answer a question. It is shown without sources. */
+export const NOT_COVERED = "Your group's material doesn't cover this. Try other words, or add a file that does.";
+
 /** Returns why a key cannot be used, or null if Gemini accepts it. */
 export async function checkKey(key: string): Promise<string | null> {
   try {
@@ -92,7 +95,7 @@ export function createAi(key: string) {
     const text = data.candidates?.[0]?.content?.parts?.map((p: { text?: string }) => p.text ?? '').join('').trim();
     if (!text) throw new Error('the AI returned an empty answer');
     // A fixed reply, so a question that is not covered never comes back with sources.
-    if (text.includes('NOT_IN_MATERIAL')) return "Your group's material doesn't cover this. Try other words, or add a file that does.";
+    if (text.includes('NOT_IN_MATERIAL')) return NOT_COVERED;
     return text;
   }
 
