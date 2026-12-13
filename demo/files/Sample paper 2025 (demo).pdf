@@ -1,0 +1,45 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 986 >>
+stream
+BT /F1 12 Tf 56 772 Td (Database Management Systems - Sample paper 2025 \(practice only\)) Tj ET
+BT /F1 10 Tf 56 757 Td (Answer all questions. Marks are shown in brackets.) Tj ET
+BT /F1 10 Tf 56 742 Td ( ) Tj ET
+BT /F1 11 Tf 56 726 Td (Q1. How does BCNF differ from third normal form? [7 marks]) Tj ET
+BT /F1 10 Tf 56 711 Td ( ) Tj ET
+BT /F1 11 Tf 56 694 Td (Q2. Why is a write-ahead log needed for atomicity and durability? [5 marks]) Tj ET
+BT /F1 10 Tf 56 679 Td ( ) Tj ET
+BT /F1 11 Tf 56 663 Td (Q3. Describe strict two phase locking and the problem it prevents. [6 marks]) Tj ET
+BT /F1 10 Tf 56 648 Td ( ) Tj ET
+BT /F1 11 Tf 56 631 Td (Q4. Why are B+ trees preferred for database indexes? [8 marks]) Tj ET
+BT /F1 10 Tf 56 616 Td ( ) Tj ET
+BT /F1 11 Tf 56 600 Td (Q5. What is a partial dependency? Which normal form removes it? [4 marks]) Tj ET
+BT /F1 10 Tf 56 585 Td ( ) Tj ET
+BT /F1 11 Tf 56 568 Td (Q6. What is a view? How does a materialized view differ from it? [5 marks]) Tj ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1348
+%%EOF

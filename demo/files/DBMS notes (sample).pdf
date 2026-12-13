@@ -1,0 +1,189 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R] /Count 8 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 1012 >>
+stream
+BT /F1 16 Tf 56 766 Td (Keys in the relational model) Tj ET
+BT /F1 8 Tf 56 754 Td ( ) Tj ET
+BT /F1 11 Tf 56 738 Td (A relation is a table of rows called tuples and columns called attributes. A) Tj ET
+BT /F1 11 Tf 56 721 Td (superkey is any set of attributes that identifies a tuple uniquely. A candidate) Tj ET
+BT /F1 11 Tf 56 705 Td (key is a minimal superkey: removing any attribute from it loses uniqueness. One) Tj ET
+BT /F1 11 Tf 56 688 Td (candidate key is chosen as the primary key, and the others are called alternate) Tj ET
+BT /F1 11 Tf 56 672 Td (keys.) Tj ET
+BT /F1 8 Tf 56 660 Td ( ) Tj ET
+BT /F1 11 Tf 56 643 Td (A primary key can never contain NULL. This rule is called entity integrity. A) Tj ET
+BT /F1 11 Tf 56 627 Td (foreign key is a set of attributes in one relation that refers to the primary key) Tj ET
+BT /F1 11 Tf 56 610 Td (of another relation. Referential integrity requires every foreign key value to) Tj ET
+BT /F1 11 Tf 56 594 Td (match an existing primary key value or be NULL.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 867 >>
+stream
+BT /F1 16 Tf 56 766 Td (Functional dependencies and first normal form) Tj ET
+BT /F1 8 Tf 56 754 Td ( ) Tj ET
+BT /F1 11 Tf 56 738 Td (A functional dependency X -> Y holds when two tuples that agree on X must also) Tj ET
+BT /F1 11 Tf 56 721 Td (agree on Y. A partial dependency is one where a non-key attribute depends on only) Tj ET
+BT /F1 11 Tf 56 705 Td (part of a composite candidate key. A transitive dependency is one where a non-key) Tj ET
+BT /F1 11 Tf 56 688 Td (attribute depends on another non-key attribute.) Tj ET
+BT /F1 8 Tf 56 676 Td ( ) Tj ET
+BT /F1 11 Tf 56 660 Td (A relation is in first normal form \(1NF\) when every attribute holds a single) Tj ET
+BT /F1 11 Tf 56 643 Td (atomic value. Repeating groups, such as several phone numbers in one field, break) Tj ET
+BT /F1 11 Tf 56 627 Td (1NF and are moved into separate rows or a separate table.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 964 >>
+stream
+BT /F1 16 Tf 56 766 Td (Second, third and Boyce-Codd normal forms) Tj ET
+BT /F1 8 Tf 56 754 Td ( ) Tj ET
+BT /F1 11 Tf 56 738 Td (A relation is in second normal form \(2NF\) when it is in 1NF and has no partial) Tj ET
+BT /F1 11 Tf 56 721 Td (dependency. A relation is in third normal form \(3NF\) when it is in 2NF and has no) Tj ET
+BT /F1 11 Tf 56 705 Td (transitive dependency. For example, in Student\(roll, dept_id, dept_name\),) Tj ET
+BT /F1 11 Tf 56 688 Td (dept_name depends on dept_id, which depends on roll. Splitting it into) Tj ET
+BT /F1 11 Tf 56 672 Td (Student\(roll, dept_id\) and Department\(dept_id, dept_name\) gives 3NF.) Tj ET
+BT /F1 8 Tf 56 660 Td ( ) Tj ET
+BT /F1 11 Tf 56 643 Td (Boyce-Codd normal form \(BCNF\) is stricter: for every non-trivial functional) Tj ET
+BT /F1 11 Tf 56 627 Td (dependency X -> Y, X must be a superkey. A relation can be in 3NF but not in BCNF) Tj ET
+BT /F1 11 Tf 56 610 Td (when Y is part of a candidate key.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 956 >>
+stream
+BT /F1 16 Tf 56 766 Td (Transactions and ACID properties) Tj ET
+BT /F1 8 Tf 56 754 Td ( ) Tj ET
+BT /F1 11 Tf 56 738 Td (A transaction is a sequence of operations treated as one logical unit of work.) Tj ET
+BT /F1 11 Tf 56 721 Td (Atomicity means either all of its operations happen or none of them do.) Tj ET
+BT /F1 11 Tf 56 705 Td (Consistency means a transaction takes the database from one valid state to) Tj ET
+BT /F1 11 Tf 56 688 Td (another. Isolation means concurrent transactions do not see each other's) Tj ET
+BT /F1 11 Tf 56 672 Td (unfinished changes. Durability means committed changes survive a crash.) Tj ET
+BT /F1 8 Tf 56 660 Td ( ) Tj ET
+BT /F1 11 Tf 56 643 Td (The recovery manager provides atomicity and durability using a write-ahead log:) Tj ET
+BT /F1 11 Tf 56 627 Td (the log record is written to disk before the data page it describes. COMMIT makes) Tj ET
+BT /F1 11 Tf 56 610 Td (the changes permanent and ROLLBACK undoes them.) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 1071 >>
+stream
+BT /F1 16 Tf 56 766 Td (Concurrency control and two phase locking) Tj ET
+BT /F1 8 Tf 56 754 Td ( ) Tj ET
+BT /F1 11 Tf 56 738 Td (Without control, concurrent transactions cause lost updates, dirty reads and) Tj ET
+BT /F1 11 Tf 56 721 Td (unrepeatable reads. A shared lock allows reading and an exclusive lock allows) Tj ET
+BT /F1 11 Tf 56 705 Td (writing. In two phase locking \(2PL\), a transaction has a growing phase in which it) Tj ET
+BT /F1 11 Tf 56 688 Td (only acquires locks, followed by a shrinking phase in which it only releases them.) Tj ET
+BT /F1 8 Tf 56 676 Td ( ) Tj ET
+BT /F1 11 Tf 56 660 Td (2PL guarantees conflict serializability but can cause deadlock, where transactions) Tj ET
+BT /F1 11 Tf 56 643 Td (wait for each other forever. A deadlock is found using a wait-for graph: a cycle) Tj ET
+BT /F1 11 Tf 56 627 Td (means deadlock, and one transaction is chosen as the victim and rolled back.) Tj ET
+BT /F1 11 Tf 56 610 Td (Strict 2PL holds all exclusive locks until commit, which also prevents cascading) Tj ET
+BT /F1 11 Tf 56 594 Td (rollbacks.) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 939 >>
+stream
+BT /F1 16 Tf 56 766 Td (Indexing with B trees and B+ trees) Tj ET
+BT /F1 8 Tf 56 754 Td ( ) Tj ET
+BT /F1 11 Tf 56 738 Td (An index is an extra structure that speeds up search at the cost of extra space) Tj ET
+BT /F1 11 Tf 56 721 Td (and slower inserts. In a B tree, both internal nodes and leaf nodes store record) Tj ET
+BT /F1 11 Tf 56 705 Td (pointers. In a B+ tree, record pointers are stored only in the leaf nodes, and the) Tj ET
+BT /F1 11 Tf 56 688 Td (leaves are linked together in a list.) Tj ET
+BT /F1 8 Tf 56 676 Td ( ) Tj ET
+BT /F1 11 Tf 56 660 Td (Because internal nodes of a B+ tree hold only keys, each node holds more keys, so) Tj ET
+BT /F1 11 Tf 56 643 Td (the tree is shallower and needs fewer disk reads. The linked leaves make range) Tj ET
+BT /F1 11 Tf 56 627 Td (queries efficient. A clustered index decides the physical order of rows, so a) Tj ET
+BT /F1 11 Tf 56 610 Td (table can have only one clustered index.) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 17 0 R >>
+endobj
+17 0 obj
+<< /Length 910 >>
+stream
+BT /F1 16 Tf 56 766 Td (Joins in SQL) Tj ET
+BT /F1 8 Tf 56 754 Td ( ) Tj ET
+BT /F1 11 Tf 56 738 Td (An inner join returns only the rows that match in both tables. A left outer join) Tj ET
+BT /F1 11 Tf 56 721 Td (returns every row of the left table and fills NULL where the right table has no) Tj ET
+BT /F1 11 Tf 56 705 Td (match. A right outer join does the same for the right table, and a full outer join) Tj ET
+BT /F1 11 Tf 56 688 Td (keeps unmatched rows from both sides.) Tj ET
+BT /F1 8 Tf 56 676 Td ( ) Tj ET
+BT /F1 11 Tf 56 660 Td (A cross join pairs every row of one table with every row of the other. A self join) Tj ET
+BT /F1 11 Tf 56 643 Td (joins a table with itself, for example to list each employee beside their manager.) Tj ET
+BT /F1 11 Tf 56 627 Td (A natural join matches all columns that have the same name, which can be risky) Tj ET
+BT /F1 11 Tf 56 610 Td (when a new column is added.) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 19 0 R >>
+endobj
+19 0 obj
+<< /Length 855 >>
+stream
+BT /F1 16 Tf 56 766 Td (Views, triggers and stored procedures) Tj ET
+BT /F1 8 Tf 56 754 Td ( ) Tj ET
+BT /F1 11 Tf 56 738 Td (A view is a saved query that behaves like a virtual table. It stores no data of) Tj ET
+BT /F1 11 Tf 56 721 Td (its own and is useful for hiding columns and simplifying queries. A materialized) Tj ET
+BT /F1 11 Tf 56 705 Td (view stores its result and must be refreshed.) Tj ET
+BT /F1 8 Tf 56 693 Td ( ) Tj ET
+BT /F1 11 Tf 56 676 Td (A trigger is code that the database runs automatically before or after an insert,) Tj ET
+BT /F1 11 Tf 56 660 Td (update or delete. A stored procedure is a named program kept in the database and) Tj ET
+BT /F1 11 Tf 56 643 Td (called explicitly. Triggers suit rules that must always be enforced, while) Tj ET
+BT /F1 11 Tf 56 627 Td (procedures suit operations an application starts on purpose.) Tj ET
+endstream
+endobj
+xref
+0 20
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000162 00000 n 
+0000000232 00000 n 
+0000000358 00000 n 
+0000001422 00000 n 
+0000001548 00000 n 
+0000002466 00000 n 
+0000002592 00000 n 
+0000003607 00000 n 
+0000003735 00000 n 
+0000004743 00000 n 
+0000004871 00000 n 
+0000005995 00000 n 
+0000006123 00000 n 
+0000007114 00000 n 
+0000007242 00000 n 
+0000008204 00000 n 
+0000008332 00000 n 
+trailer
+<< /Size 20 /Root 1 0 R >>
+startxref
+9239
+%%EOF
