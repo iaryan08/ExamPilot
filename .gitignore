@@ -1,0 +1,27 @@
+node_modules/
+.next/
+.env
+.env*.local
+*.tsbuildinfo
+next-env.d.ts
+
+# AI agent / Claude files
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.agents/
+AGENTS.md
+
+# OS files
+.DS_Store
+Thumbs.db
+# AI agent / Claude files
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.agents/
+AGENTS.md
+
+# OS files
+.DS_Store
+Thumbs.db
